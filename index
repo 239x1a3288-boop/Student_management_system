@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Student Management System</h1>
+
+    <!-- Add Student -->
+    <div class="container">
+        <h2>Add Student</h2>
+        <form action="http://localhost:8080/api/user/addst" method="post">
+            <input type="number" name="id" placeholder="Student ID" required>
+            <input type="text" name="st_name" placeholder="Student Name" required>
+            <input type="text" name="usn" placeholder="USN" required>
+            <button type="submit">Add Student</button>
+        </form>
+    </div>
+
+    <!-- Update Student -->
+    <div class="container">
+        <h2>Update Student</h2>
+        <form action="http://localhost:8080/api/user/Updatest" method="post">
+            <input type="number" name="id" placeholder="Student ID" required>
+            <input type="text" name="st_name" placeholder="New Name" required>
+            <input type="text" name="usn" placeholder="New USN" required>
+            <button type="submit">Update Student</button>
+        </form>
+    </div>
+
+    <!-- Delete Student -->
+    <div class="container">
+        <h2>Delete Student</h2>
+        <form action="http://localhost:8080/api/user/deletest/1" method="post">
+            <input type="number" placeholder="Student ID (edit URL manually)">
+            <button class="delete" type="submit">Delete Student</button>
+        </form>
+        <p class="note">Note: Change ID in the URL manually</p>
+    </div>
+
+</body>
+</html>
